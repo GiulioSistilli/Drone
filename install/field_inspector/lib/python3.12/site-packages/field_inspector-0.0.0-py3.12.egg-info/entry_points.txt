@@ -1,0 +1,3 @@
+[console_scripts]
+auto_inspector_node = field_inspector.auto_inspector_node:main
+mujoco_sim_node = field_inspector.mujoco_sim_node:main

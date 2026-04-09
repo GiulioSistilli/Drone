@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/field_inspector/field_inspector.egg-info/PKG-INFO
+writing dependency_links to ../../build/field_inspector/field_inspector.egg-info/dependency_links.txt
+writing entry points to ../../build/field_inspector/field_inspector.egg-info/entry_points.txt
+writing requirements to ../../build/field_inspector/field_inspector.egg-info/requires.txt
+writing top-level names to ../../build/field_inspector/field_inspector.egg-info/top_level.txt
+reading manifest file '../../build/field_inspector/field_inspector.egg-info/SOURCES.txt'
+writing manifest file '../../build/field_inspector/field_inspector.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/field_inspector/field_inspector.egg-info to /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector-0.0.0-py3.12.egg-info
+running install_scripts
+Installing auto_inspector_node script to /home/gsistilli/drone_ws/install/field_inspector/lib/field_inspector
+Installing mujoco_sim_node script to /home/gsistilli/drone_ws/install/field_inspector/lib/field_inspector
+writing list of installed files to '/home/gsistilli/drone_ws/build/field_inspector/install.log'

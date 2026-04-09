@@ -1,0 +1,43 @@
+[0.000000] (-) TimerEvent: {}
+[0.000609] (field_inspector) JobQueued: {'identifier': 'field_inspector', 'dependencies': OrderedDict()}
+[0.001520] (field_inspector) JobStarted: {'identifier': 'field_inspector'}
+[0.100229] (-) TimerEvent: {}
+[0.200405] (-) TimerEvent: {}
+[0.300761] (-) TimerEvent: {}
+[0.400895] (-) TimerEvent: {}
+[0.501090] (-) TimerEvent: {}
+[0.601325] (-) TimerEvent: {}
+[0.701531] (-) TimerEvent: {}
+[0.784418] (field_inspector) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/field_inspector', 'build', '--build-base', '/home/gsistilli/drone_ws/build/field_inspector/build', 'install', '--record', '/home/gsistilli/drone_ws/build/field_inspector/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/gsistilli/drone_ws/src/field_inspector', 'env': {'USER': 'gsistilli', 'SSH_CLIENT': '192.168.89.1 55066 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gsistilli', 'OLDPWD': '/home/gsistilli', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gsistilli', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '32', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/gsistilli/drone_ws/build/field_inspector', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.89.1 55066 192.168.89.130 22', 'PYTHONPATH': '/home/gsistilli/drone_ws/build/field_inspector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[0.801674] (-) TimerEvent: {}
+[0.901917] (-) TimerEvent: {}
+[1.002115] (-) TimerEvent: {}
+[1.064166] (field_inspector) StdoutLine: {'line': b'running egg_info\n'}
+[1.084609] (field_inspector) StdoutLine: {'line': b'writing ../../build/field_inspector/field_inspector.egg-info/PKG-INFO\n'}
+[1.085047] (field_inspector) StdoutLine: {'line': b'writing dependency_links to ../../build/field_inspector/field_inspector.egg-info/dependency_links.txt\n'}
+[1.085520] (field_inspector) StdoutLine: {'line': b'writing entry points to ../../build/field_inspector/field_inspector.egg-info/entry_points.txt\n'}
+[1.086362] (field_inspector) StdoutLine: {'line': b'writing requirements to ../../build/field_inspector/field_inspector.egg-info/requires.txt\n'}
+[1.086459] (field_inspector) StdoutLine: {'line': b'writing top-level names to ../../build/field_inspector/field_inspector.egg-info/top_level.txt\n'}
+[1.102260] (-) TimerEvent: {}
+[1.127824] (field_inspector) StdoutLine: {'line': b"reading manifest file '../../build/field_inspector/field_inspector.egg-info/SOURCES.txt'\n"}
+[1.128743] (field_inspector) StdoutLine: {'line': b"writing manifest file '../../build/field_inspector/field_inspector.egg-info/SOURCES.txt'\n"}
+[1.129129] (field_inspector) StdoutLine: {'line': b'running build\n'}
+[1.129362] (field_inspector) StdoutLine: {'line': b'running build_py\n'}
+[1.129695] (field_inspector) StdoutLine: {'line': b'copying field_inspector/mujoco_sim_node.py -> /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector\n'}
+[1.130155] (field_inspector) StdoutLine: {'line': b'running install\n'}
+[1.136382] (field_inspector) StdoutLine: {'line': b'running install_lib\n'}
+[1.157965] (field_inspector) StdoutLine: {'line': b'copying /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector/mujoco_sim_node.py -> /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector\n'}
+[1.158642] (field_inspector) StdoutLine: {'line': b'byte-compiling /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector/mujoco_sim_node.py to mujoco_sim_node.cpython-312.pyc\n'}
+[1.161844] (field_inspector) StdoutLine: {'line': b'running install_data\n'}
+[1.161954] (field_inspector) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.182136] (field_inspector) StdoutLine: {'line': b"removing '/home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[1.182526] (field_inspector) StdoutLine: {'line': b'Copying ../../build/field_inspector/field_inspector.egg-info to /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector-0.0.0-py3.12.egg-info\n'}
+[1.183525] (field_inspector) StdoutLine: {'line': b'running install_scripts\n'}
+[1.202366] (-) TimerEvent: {}
+[1.302577] (-) TimerEvent: {}
+[1.340577] (field_inspector) StdoutLine: {'line': b'Installing auto_inspector_node script to /home/gsistilli/drone_ws/install/field_inspector/lib/field_inspector\n'}
+[1.366403] (field_inspector) StdoutLine: {'line': b'Installing mujoco_sim_node script to /home/gsistilli/drone_ws/install/field_inspector/lib/field_inspector\n'}
+[1.366527] (field_inspector) StdoutLine: {'line': b"writing list of installed files to '/home/gsistilli/drone_ws/build/field_inspector/install.log'\n"}
+[1.367400] (field_inspector) CommandEnded: {'returncode': 0}
+[1.377081] (field_inspector) JobEnded: {'identifier': 'field_inspector', 'rc': 0}
+[1.377829] (-) EventReactorShutdown: {}

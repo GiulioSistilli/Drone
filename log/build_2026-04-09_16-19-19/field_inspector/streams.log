@@ -1,0 +1,45 @@
+[3.504s] Invoking command in '/home/gsistilli/drone_ws/field_inspector': PYTHONPATH=/home/gsistilli/drone_ws/build/field_inspector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/field_inspector build --build-base /home/gsistilli/drone_ws/build/field_inspector/build install --record /home/gsistilli/drone_ws/build/field_inspector/install.log --single-version-externally-managed install_data
+[4.352s] running egg_info
+[4.353s] creating ../build/field_inspector/field_inspector.egg-info
+[4.434s] writing ../build/field_inspector/field_inspector.egg-info/PKG-INFO
+[4.434s] writing dependency_links to ../build/field_inspector/field_inspector.egg-info/dependency_links.txt
+[4.435s] writing entry points to ../build/field_inspector/field_inspector.egg-info/entry_points.txt
+[4.436s] writing requirements to ../build/field_inspector/field_inspector.egg-info/requires.txt
+[4.437s] writing top-level names to ../build/field_inspector/field_inspector.egg-info/top_level.txt
+[4.438s] writing manifest file '../build/field_inspector/field_inspector.egg-info/SOURCES.txt'
+[4.648s] reading manifest file '../build/field_inspector/field_inspector.egg-info/SOURCES.txt'
+[4.649s] writing manifest file '../build/field_inspector/field_inspector.egg-info/SOURCES.txt'
+[4.650s] running build
+[4.651s] running build_py
+[4.651s] creating /home/gsistilli/drone_ws/build/field_inspector/build
+[4.652s] creating /home/gsistilli/drone_ws/build/field_inspector/build/lib
+[4.652s] creating /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector
+[4.652s] copying field_inspector/auto_inspector_node.py -> /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector
+[4.654s] copying field_inspector/__init__.py -> /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector
+[4.655s] copying field_inspector/mujoco_sim_node.py -> /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector
+[4.657s] running install
+[4.676s] running install_lib
+[4.736s] creating /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector
+[4.737s] copying /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector/auto_inspector_node.py -> /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector
+[4.737s] copying /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector/__init__.py -> /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector
+[4.737s] copying /home/gsistilli/drone_ws/build/field_inspector/build/lib/field_inspector/mujoco_sim_node.py -> /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector
+[4.739s] byte-compiling /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector/auto_inspector_node.py to auto_inspector_node.cpython-312.pyc
+[4.742s] byte-compiling /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector/__init__.py to __init__.cpython-312.pyc
+[4.742s] byte-compiling /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector/mujoco_sim_node.py to mujoco_sim_node.cpython-312.pyc
+[4.746s] running install_data
+[4.746s] creating /home/gsistilli/drone_ws/install/field_inspector/share/ament_index
+[4.746s] creating /home/gsistilli/drone_ws/install/field_inspector/share/ament_index/resource_index
+[4.747s] creating /home/gsistilli/drone_ws/install/field_inspector/share/ament_index/resource_index/packages
+[4.747s] copying resource/field_inspector -> /home/gsistilli/drone_ws/install/field_inspector/share/ament_index/resource_index/packages
+[4.748s] copying package.xml -> /home/gsistilli/drone_ws/install/field_inspector/share/field_inspector
+[4.749s] creating /home/gsistilli/drone_ws/install/field_inspector/share/field_inspector/launch
+[4.749s] copying launch/simulation_launch.py -> /home/gsistilli/drone_ws/install/field_inspector/share/field_inspector/launch
+[4.749s] creating /home/gsistilli/drone_ws/install/field_inspector/share/field_inspector/models
+[4.749s] copying models/world.xml -> /home/gsistilli/drone_ws/install/field_inspector/share/field_inspector/models
+[4.750s] running install_egg_info
+[4.816s] Copying ../build/field_inspector/field_inspector.egg-info to /home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages/field_inspector-0.0.0-py3.12.egg-info
+[4.818s] running install_scripts
+[5.245s] Installing auto_inspector_node script to /home/gsistilli/drone_ws/install/field_inspector/lib/field_inspector
+[5.245s] Installing mujoco_sim_node script to /home/gsistilli/drone_ws/install/field_inspector/lib/field_inspector
+[5.245s] writing list of installed files to '/home/gsistilli/drone_ws/build/field_inspector/install.log'
+[5.365s] Invoked command in '/home/gsistilli/drone_ws/field_inspector' returned '0': PYTHONPATH=/home/gsistilli/drone_ws/build/field_inspector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gsistilli/drone_ws/install/field_inspector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/field_inspector build --build-base /home/gsistilli/drone_ws/build/field_inspector/build install --record /home/gsistilli/drone_ws/build/field_inspector/install.log --single-version-externally-managed install_data
